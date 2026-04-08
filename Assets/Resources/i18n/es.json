@@ -1,0 +1,16 @@
+{
+	"translations": [
+		{
+			"key": "_inicio",
+			"value": "Inicio"
+		},
+		{
+			"key": "_stats",
+			"value": "El player {0:'0,00'} ha conseguido {1} puntos"
+		},
+		{
+			"key": "_info",
+			"value": "El player ##nombre## ha consguido ##puntos##"
+		}		
+	]
+}

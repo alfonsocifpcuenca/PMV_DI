@@ -1,0 +1,14 @@
+{
+	"translations": [
+		{
+			"key": "_inicio",
+			"value": "Start"
+		},
+		{
+			"key": "_info",
+			"value": "Player ##nombre## has scored ##puntos##"
+		}
+		
+		
+	]
+}
